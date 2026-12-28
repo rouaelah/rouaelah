@@ -1,6 +1,6 @@
 # Hey, I'm a Software Developer.
 
-### Software Developer | Applied AI Engineer | AI Research Enthusiast
+### Software Developer | Applied AI Engineer 
 
 I'm someone who enjoys learning, exploring ideas, and turning them into things that actually work.
 
